@@ -9,7 +9,7 @@ I combine technical expertise, creative problem-solving, and business analysis t
 
 **Tools:** Tableau · Microsoft Excel · Power BI · Adobe Express · Generative AI
 
-[Tableau Public](https://public.tableau.com/app/profile/tristin.anaya) | [LinkedIn](INSERT_LINKEDIN_URL)
+[Tableau Public](https://public.tableau.com/app/profile/tristin.anaya) | [LinkedIn](https://www.linkedin.com/in/tristinanaya/)
 
 ---
 
